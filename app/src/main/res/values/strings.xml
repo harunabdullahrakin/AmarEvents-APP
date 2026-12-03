@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">SMS Vault</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_channels">Channels</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_settings">Settings</string>
+    <string name="tab_pending">Pending</string>
+    <string name="tab_stored">Stored</string>
+    <string name="tab_used">Used</string>
+    <string name="tab_errors">Errors</string>
+    <string name="terms_title">Terms &amp; Conditions</string>
+    <string name="terms_accept_label">I have read and agree to the Terms &amp; Conditions and SMS Syncing Policy</string>
+    <string name="terms_accept_cta">Accept &amp; Continue</string>
+    <string name="terms_decline_cta">Decline &amp; Exit</string>
+    <string name="pairing_title">Pair Companion Device</string>
+    <string name="pairing_subtitle">Enter your dashboard pairing code or scan the QR code to sync filtered SMS alerts and verify ticket orders.</string>
+    <string name="pairing_code_label">Pairing Code</string>
+    <string name="pairing_device_name_label">Device Name</string>
+    <string name="pairing_connect_cta">Pair &amp; Connect</string>
+    <string name="pairing_scan_qr_cta">Scan QR Code</string>
+    <string name="action_sync_inbox">Sync Inbox Now</string>
+    <string name="action_flush_queue">Sync Pending Queue</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_clear_logs">Clear Selected Logs</string>
+    <string name="action_unpair">Unpair Device</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_approve">Approve</string>
+    <string name="action_deny">Deny</string>
+    <string name="action_enable_all">Enable All</string>
+    <string name="action_disable_all">Disable All</string>
+    <string name="search_logs_placeholder">Search synced SMS alerts or senders…</string>
+    <string name="search_orders_placeholder">Search orders by attendee, event, phone, or TrxID…</string>
+</resources>

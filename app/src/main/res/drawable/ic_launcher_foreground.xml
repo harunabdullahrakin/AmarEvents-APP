@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Vibrant orange speech bubble with rounded corners and lower-left tail inside 66dp safe zone -->
+    <path
+        android:fillColor="#F26622"
+        android:pathData="M34.5,29.5 L73.5,29.5 Q80.5,29.5 80.5,36.5 L80.5,63.5 Q80.5,70.5 73.5,70.5 L49.8,70.5 L38.0,81.4 Q36.0,83.2 36.0,80.5 L36.0,70.5 L34.5,70.5 Q27.5,70.5 27.5,63.5 L27.5,36.5 Q27.5,29.5 34.5,29.5 Z" />
+
+    <!-- Rotated geometric arch-and-crossbar cutout matching the brand emblem -->
+    <group
+        android:pivotX="54"
+        android:pivotY="50"
+        android:rotation="-55">
+        <path
+            android:pathData="M45.8,60.2 L45.8,47.2 A8.2,8.2 0 1,1 62.2,47.2 L62.2,60.2"
+            android:strokeWidth="4.3"
+            android:strokeColor="#F8F9FB"
+            android:strokeLineCap="butt"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M45.8,52.8 L51.4,52.8 M56.6,52.8 L62.2,52.8"
+            android:strokeWidth="4.2"
+            android:strokeColor="#F8F9FB"
+            android:strokeLineCap="butt" />
+    </group>
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "SMS Vault",
+  "description": "Filter and automatically save phone SMS messages by sender brand name, contact, or phone number and shortcode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

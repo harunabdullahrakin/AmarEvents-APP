@@ -8,6 +8,8 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
 
@@ -40,8 +42,21 @@ jobs:
             gradle assembleDebug
           fi
 
+      - name: Prepare APK for Release
+        run: |
+          APK_PATH=$(find . -path "*/build/outputs/apk/debug/*.apk" | head -n 1)
+          cp "$APK_PATH" AmarEvents-Companion.apk
+
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
           name: amarevents-companion-apk
-          path: "**/build/outputs/apk/debug/*.apk"
+          path: AmarEvents-Companion.apk
+
+      - name: Publish to GitHub Releases
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: AmarEvents Companion (Latest)
+          body: "Automated build from run #${{ github.run_number }}."
+          files: AmarEvents-Companion.apk
